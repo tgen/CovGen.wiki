@@ -17,7 +17,7 @@ If you have annotated your variants using snpEff with the ANN annotation standar
 
 ## Workflow
 
-![Diagram](/CovGen.jpg)
+![Diagram](https://github.com/tgen/CovGen/blob/master/CovGen.jpg)
 
 ## System requirements
 * 36G of RAM
